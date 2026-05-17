@@ -1,0 +1,14 @@
+{
+  "name": "db-master",
+  "version": "1.0.0",
+  "description": "Database Master MCP for Gemini Powerpack",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "pg": "^8.11.3",
+    "mysql2": "^3.9.1"
+  }
+}

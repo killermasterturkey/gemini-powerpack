@@ -1,0 +1,131 @@
+{
+    "common": {
+        "app_title": "Gemini Powerpack: Omni-Workstation",
+        "home": "Home",
+        "features": "Features",
+        "install": "Install",
+        "docs": "Docs",
+        "github": "GitHub",
+        "back_to_home": "← Back to Home",
+        "footer_text": "Developed with passion by killermasterturkey.",
+        "lang_name": "English",
+        "learn_more": "Learn More →",
+        "cli_example_label": "CLI Command"
+    },
+    "hero": {
+        "title": "Gemini Omni-Workstation",
+        "subtitle": "A New Era in AI Autonomy. A superpower suite that transforms Gemini CLI into the world's most powerful developer station.",
+        "cta_start": "Get Started",
+        "cta_docs": "Explore Features"
+    },
+    "features": {
+        "token_master": {
+            "title": "Token-Master V2",
+            "short": "Smart context manager reducing token consumption by 80%.",
+            "long": "Token-Master V2 was developed to overcome the 'Context Window' limits encountered when working on massive codebases. It processes file content through a local analysis before sending it to Gemini.",
+            "how": "Using AST-like scanning, it strips non-code comments and excessive whitespace. It also automatically summarizes huge JSON structures or thousand-line lists, presenting only the core logic to Gemini.",
+            "benefits": [
+                "Minimizes API costs.",
+                "Prevents Gemini from 'losing focus' in large files.",
+                "Increases code analysis speed by 3x."
+            ],
+            "command": "gemini /token_master:ultra_read path='src/app.tsx'"
+        },
+        "doc_reader": {
+            "title": "Doc-Reader Pro",
+            "short": "Converts PDF, Excel, and Word files into AI-Markdown format.",
+            "long": "In corporate projects, documentation is often stored in PDFs or Excel sheets. Doc-Reader Pro eliminates the need to leave the terminal to read these files.",
+            "how": "Using an advanced Python-based engine, it transforms PDF tables, complex Excel cells, and structured Word paragraphs into clean, hierarchical Markdown.",
+            "benefits": [
+                "Injects document content directly into your code.",
+                "Makes tabular data analyzable.",
+                "Saves time and maintains context integrity."
+            ],
+            "command": "gemini /doc_reader:parse path='spec.pdf'"
+        },
+        "omni_bridge": {
+            "title": "Omni-Bridge",
+            "short": "Seamless command bridge between Windows, Mac, and Linux.",
+            "long": "Completely eliminates terminal command discrepancies (PowerShell vs Bash) based on the operating system.",
+            "how": "Equipped with an intuitive intent detection engine, it takes generic commands like 'kill port' and prepares the native command for the current OS with sudo rights.",
+            "benefits": [
+                "Eliminates the risk of running incorrect commands.",
+                "Provides cross-platform portable automation.",
+                "Offers more secure system management."
+            ],
+            "command": "gemini /omni_bridge:exec action='kill_port' args=['8080']"
+        },
+        "git_genius": {
+            "title": "Git-Genius",
+            "short": "AI-powered smart Git management and PR automation.",
+            "long": "Git-Genius manages version control processes as a partner, not just a tool.",
+            "how": "Analyzes all changes line by line, suggests the best commit message in 3 different alternatives, and generates detailed PR descriptions based on project trajectory.",
+            "benefits": [
+                "Professional and standard-compliant commit history.",
+                "Reduces PR writing time from 10 minutes to 2 seconds.",
+                "Strengthens team communication."
+            ],
+            "command": "gemini /skills:git-genius"
+        },
+        "deep_researcher": {
+            "title": "Deep-Researcher",
+            "short": "Autonomous research agent that deep-dives into the web.",
+            "long": "Does far more than a standard web search by following a layered crawling strategy.",
+            "how": "Researches your topic via Google, identifies the top 10 most reliable sites, reads their content autonomously, cross-references data, and prepares an academic-grade report.",
+            "benefits": [
+                "Zeroes out the possibility of AI hallucinations.",
+                "Ensures code is based on the latest technologies.",
+                "Automates market research and technical analysis."
+            ],
+            "command": "gemini /skills:deep-researcher 'Next.js 15 Server Actions'"
+        },
+        "memory_architect": {
+            "title": "Memory-Architect",
+            "short": "The 'Second Brain' that never forgets project details.",
+            "long": "Protects project rules, architectural decisions, and user preferences even if the context window is cleared.",
+            "how": "Uses Knowledge Graph infrastructure to establish project-specific entities and relations. Records every decision and recalls it in seconds when needed.",
+            "benefits": [
+                "Ensures consistent and sustainable development.",
+                "Solves the AI memory loss problem.",
+                "Provides instant orientation for new developers."
+            ],
+            "command": "gemini /skills:memory-architect"
+        },
+        "file_transfer": {
+            "title": "File-Transfer",
+            "short": "Autonomous file bridge between cloud and local systems.",
+            "long": "Managing large files, images, or datasets is no longer a manual task.",
+            "how": "Downloads files via URL or uploads them to remote API endpoints autonomously using Stream API and multipart form structures.",
+            "benefits": [
+                "Simplifies incorporating external resources.",
+                "Automates asset management.",
+                "Provides fast and secure data transfer."
+            ],
+            "command": "gemini /file_transfer:download_file url='...'"
+        },
+        "onboarding_wizard": {
+            "title": "Onboarding-Wizard",
+            "short": "Architect-in-chief that starts new projects with the right architecture.",
+            "long": "Gemini Powerpack designs how a project should start for you.",
+            "how": "After understanding your intent, it asks 4-5 multiple-choice technical questions. Based on your answers, it selects the optimized stack and starts the project.",
+            "benefits": [
+                "Eliminating the risk of incorrect technology choice.",
+                "Increases project setup speed by 500%.",
+                "Offers Lead Developer level planning."
+            ],
+            "command": "gemini 'Let's build a new crypto bot'"
+        },
+        "system_healer": {
+            "title": "System-Healer",
+            "short": "Autonomous mechanic that silently finds and fixes errors.",
+            "long": "Debugging will no longer consume your time.",
+            "how": "Triggered automatically upon encountering an error. Reads error logs, analyzes source code, applies the fix, and verifies by re-running tests.",
+            "benefits": [
+                "Frees the developer from routine errors.",
+                "Creates self-healing codebases.",
+                "Offers an uninterrupted development process."
+            ],
+            "command": "Triggered autonomously on error."
+        }
+    }
+}

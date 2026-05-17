@@ -1,0 +1,29 @@
+{
+  "name": "gemini-powerpack",
+  "version": "1.0.0",
+  "description": "The Ultimate Autonomous AI Workstation for modern engineers.",
+  "main": "index.js",
+  "bin": {
+    "gpm": "bin/gpm.js"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "mcp",
+    "autonomous",
+    "workstation",
+    "productivity"
+  ],
+  "author": "Killer Master TURKEY <killermasterturkey@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}

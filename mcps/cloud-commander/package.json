@@ -1,0 +1,13 @@
+{
+  "name": "cloud-commander",
+  "version": "1.0.0",
+  "description": "Cloud and Container Commander MCP for Gemini Powerpack",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dockerode": "^3.3.5"
+  }
+}

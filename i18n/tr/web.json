@@ -1,0 +1,131 @@
+{
+    "common": {
+        "app_title": "Gemini Powerpack: Omni-Workstation",
+        "home": "Ana Sayfa",
+        "features": "Özellikler",
+        "install": "Kurulum",
+        "docs": "Dokümantasyon",
+        "github": "GitHub",
+        "back_to_home": "← Ana Sayfaya Dön",
+        "footer_text": "killermasterturkey tarafından tutkuyla geliştirildi.",
+        "lang_name": "Türkçe",
+        "learn_more": "Daha Fazla Bilgi →",
+        "cli_example_label": "CLI Komutu"
+    },
+    "hero": {
+        "title": "Gemini Omni-Workstation",
+        "subtitle": "Yapay Zeka Otonomisinde Yeni Bir Çağ. Gemini CLI'ı dünyanın en güçlü geliştirici istasyonuna dönüştüren süper güçler paketi.",
+        "cta_start": "Hemen Başlayın",
+        "cta_docs": "Özellikleri İncele"
+    },
+    "features": {
+        "token_master": {
+            "title": "Token-Master V2",
+            "short": "Token tüketimini %80 azaltan akıllı bağlam yöneticisi.",
+            "long": "Token-Master V2, büyük kod tabanları üzerinde çalışırken karşılaşılan 'Context Window' (Bağlam Penceresi) limitlerini aşmak için geliştirildi. Dosya içeriğini Gemini'ye göndermeden önce yerel bir analizden geçirir.",
+            "how": "AST (Abstract Syntax Tree) benzeri bir tarama yaparak; kod dışı yorumları, gereksiz boşlukları temizler. Ayrıca devasa JSON veri yapılarını veya binlerce satırlık listeleri otomatik olarak özetleyerek sadece çekirdek mantığı Gemini'ye sunar.",
+            "benefits": [
+                "API maliyetlerini minimize eder.",
+                "Gemini'nin büyük dosyalarda 'odak kaybı' yaşamasını engeller.",
+                "Kod analiz hızını 3 kat artırır."
+            ],
+            "command": "gemini /token_master:ultra_read path='src/app.tsx'"
+        },
+        "doc_reader": {
+            "title": "Doc-Reader Pro",
+            "short": "PDF, Excel ve Word dosyalarını AI-Markdown formatına çevirir.",
+            "long": "Kurumsal projelerde dokümantasyon genellikle PDF veya Excel tablolarında saklanır. Doc-Reader Pro, bu dosyaları okumak için terminalden ayrılma zorunluluğunu ortadan kaldırır.",
+            "how": "Python tabanlı gelişmiş bir motor kullanarak; PDF tablolarını, karmaşık Excel hücrelerini ve yapılandırılmış Word paragraflarını temiz, hiyerarşik bir Markdown formatına dönüştürür.",
+            "benefits": [
+                "Doküman içeriklerini doğrudan koda enjekte eder.",
+                "Tablo verilerini analiz edilebilir hale getirir.",
+                "Zaman kazandırır ve bağlam bütünlüğünü korur."
+            ],
+            "command": "gemini /doc_reader:parse path='spec.pdf'"
+        },
+        "omni_bridge": {
+            "title": "Omni-Bridge",
+            "short": "Windows, Mac ve Linux arasında kusursuz komut köprüsü.",
+            "long": "Geliştiricilerin en büyük sorunu olan işletim sistemi bazlı terminal komutu farklılıklarını (PowerShell vs Bash) tamamen ortadan kaldırır.",
+            "how": "Sezgisel bir niyet algılama motoruna sahiptir. 'Portu kapat', 'Dizini sıkıştır' gibi genel komutları alır ve o an çalışan işletim sistemine uygun native komutu sudo yetkisiyle hazırlar.",
+            "benefits": [
+                "Hatalı komut çalıştırma riskini yok eder.",
+                "Platformlar arası taşınabilir otomasyon sağlar.",
+                "Daha güvenli sistem yönetimi sunar."
+            ],
+            "command": "gemini /omni_bridge:exec action='kill_port' args=['8080']"
+        },
+        "git_genius": {
+            "title": "Git-Genius",
+            "short": "AI destekli akıllı Git yönetimi ve PR otomasyonu.",
+            "long": "Git-Genius, sürüm kontrol süreçlerini sadece bir 'tool' değil, bir iş ortağı gibi yönetir.",
+            "how": "Yapılan tüm değişiklikleri satır satır analiz eder, en uygun commit mesajını 3 farklı alternatifle sunar ve projenin gidişatına göre detaylı PR açıklamaları oluşturur.",
+            "benefits": [
+                "Profesyonel ve standartlara uygun commit geçmişi.",
+                "PR yazma süresini 10 dakikadan 2 saniyeye indirir.",
+                "Ekip içi iletişimi güçlendirir."
+            ],
+            "command": "gemini /skills:git-genius"
+        },
+        "deep_researcher": {
+            "title": "Deep-Researcher",
+            "short": "İnterneti derinlemesine tarayan otonom araştırma ajanı.",
+            "long": "Sıradan bir internet aramasından çok daha fazlasını yapar. Katmanlı bir tarama stratejisi izler.",
+            "how": "Belirlediğiniz konuyu Google üzerinden araştırır, en güvenilir 10 siteyi belirler, sitelerin içeriğini otonom olarak okur, verileri çapraz sorgular ve akademik düzeyde bir rapor hazırlar.",
+            "benefits": [
+                "Yapay zekanın 'uydurma' (hallucination) ihtimalini sıfırlar.",
+                "En güncel teknolojilere dayalı kod yazdırır.",
+                "Pazar araştırması ve teknik analizleri otomatikleştirir."
+            ],
+            "command": "gemini /skills:deep-researcher 'Next.js 15 Server Actions'"
+        },
+        "memory_architect": {
+            "title": "Memory-Architect",
+            "short": "Projenizin hiçbir detayını unutmayan 'İkinci Beyin'.",
+            "long": "Context window temizlense bile projenin anayasasını, mimari kararlarını ve kullanıcı tercihlerini korur.",
+            "how": "Knowledge Graph (Bilgi Grafiği) altyapısını kullanarak projeye özel varlıklar ve ilişkiler kurar. Verilen her kararı bu grafiğe işler ve ihtiyaç duyduğunda saniyeler içinde geri çağırır.",
+            "benefits": [
+                "Tutarlı ve sürdürülebilir geliştirme sağlar.",
+                "Yapay zekanın geçmişi hatırlamama sorununu çözer.",
+                "Yeni katılan geliştiriciler için anında oryantasyon sunar."
+            ],
+            "command": "gemini /skills:memory-architect"
+        },
+        "file_transfer": {
+            "title": "File-Transfer",
+            "short": "Bulut ve yerel sistem arasında otonom dosya köprüsü.",
+            "long": "Büyük dosyaları, resimleri veya verisetlerini yönetmek artık manuel bir işlem olmaktan çıkıyor.",
+            "how": "Stream API ve multipart form yapısı sayesinde dosyaları URL üzerinden indirir veya uzak API endpoint'lerine otonom olarak yükler.",
+            "benefits": [
+                "Dış kaynakları projeye dahil etmeyi kolaylaştırır.",
+                "Asset yönetimini otomatikleştirir.",
+                "Hızlı ve güvenli veri transferi sağlar."
+            ],
+            "command": "gemini /file_transfer:download_file url='...'"
+        },
+        "onboarding_wizard": {
+            "title": "Onboarding-Wizard",
+            "short": "Yeni projeleri en doğru mimariyle başlatan baş mimar.",
+            "long": "Bir projeye nasıl başlanması gerektiğini Gemini Powerpack sizin yerinize tasarlar.",
+            "how": "Sizin niyetinizi aldıktan sonra, size seçenekli (A, B, C) teknik sorular sorar. Cevaplarınıza göre en optimize stack'i seçer ve hafızaya kaydederek projeyi başlatır.",
+            "benefits": [
+                "Hatalı teknoloji seçimi riskini ortadan kaldırır.",
+                "Proje kurulum hızını %500 artırır.",
+                "Lead Developer seviyesinde planlama sunar."
+            ],
+            "command": "gemini 'Yeni bir e-ticaret botu yapalım'"
+        },
+        "system_healer": {
+            "title": "System-Healer",
+            "short": "Hataları sessizce bulan ve çözen otonom tamirci.",
+            "long": "Debugging (Hata ayıklama) artık sizin zamanınızı almayacak.",
+            "how": "Bir hata ile karşılaştığında otomatik devreye girer. Hata logunu okur, kaynak kodu analiz eder, çözümü uygular ve testi yeniden çalıştırarak doğrular.",
+            "benefits": [
+                "Geliştiriciyi rutin hatalardan kurtarır.",
+                "Kendi kendini iyileştiren kod tabanları oluşturur.",
+                "Kesintisiz bir geliştirme süreci sunar."
+            ],
+            "command": "Hata anında otonom olarak tetiklenir."
+        }
+    }
+}

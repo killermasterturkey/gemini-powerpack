@@ -1,0 +1,8 @@
+node_modules/
+venv/
+.env
+.gemini/
+*.log
+.DS_Store
+Thumbs.db
+package-lock.json
